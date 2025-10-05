@@ -1,81 +1,45 @@
-# Deaf Assist - Video to Text Platform
+# 🧏‍♂️ Deaf Assistance – Video to Text Converter
 
-A platform that helps process videos for accessibility by forwarding video URLs to a Zapier webhook for transcription and processing.
+## 🎯 Overview
+**Deaf Assistance** is an AI-powered web application that helps deaf and hard-of-hearing individuals by converting video or audio files into readable **text format** automatically.  
+The system uses **AssemblyAI** for transcription and **Zapier automation** to send results back to the user via email.
 
-## Terminal Usage
+---
 
-Submit videos directly from your terminal using the command-line script:
+## ⚙️ Features
+- 🎥 Upload or paste any **YouTube video link**
+- 📧 Automatically sends the transcription result to the provided **email**
+- ⚡ Integrated with **Zapier Webhooks** for seamless automation
+- 🧩 Uses **AssemblyAI API** for transcription
+- 🌍 Fully built with **Next.js 15**, **TypeScript**, and **React**
+- ☁️ Easily deployable on **Vercel**
 
-### Installation
+---
 
-No installation required! Just ensure you have Node.js 18+ installed.
+## 🧱 Tech Stack
+| Technology | Purpose |
+|-------------|----------|
+| **Next.js 15** | Frontend framework |
+| **TypeScript** | Type safety |
+| **Zapier Webhook** | Automation & email delivery |
+| **AssemblyAI API** | Audio/Video transcription |
+| **Vercel** | Deployment platform |
 
-### Usage
+---
 
-\`\`\`bash
-node scripts/submit-video.js <video-url> <gmail-address>
-\`\`\`
+## 🪄 How It Works
+1. User enters:
+   - 🎥 A video or audio URL
+   - 📧 Their email address
+2. The backend sends this data to **Zapier Webhook**.
+3. Zapier triggers **AssemblyAI API** to transcribe the media.
+4. Once transcription is complete, Zapier automatically **emails the text** back to the user.
 
-### Examples
+---
 
-\`\`\`bash
-# Submit a YouTube video
-node scripts/submit-video.js "https://youtube.com/watch?v=abc123" "user@gmail.com"
+## 🧰 Setup Instructions
 
-# Submit a Vimeo video
-node scripts/submit-video.js "https://vimeo.com/123456789" "contact@example.com"
-
-# Submit any video URL
-node scripts/submit-video.js "https://example.com/video.mp4" "admin@gmail.com"
-\`\`\`
-
-### What It Does
-
-1. **Validates** your video URL and email address
-2. **Sends** the data to the Zapier webhook
-3. **Confirms** successful submission with detailed feedback
-4. **Provides** helpful error messages if something goes wrong
-
-### Output Example
-
-\`\`\`
-🎬 Deaf Assist - Video Submission
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-📹 Video URL: https://youtube.com/watch?v=abc123
-📧 Gmail: user@gmail.com
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-⏳ Sending to Zapier webhook...
-
-✅ Success! Video submission sent to Zapier
-
-📊 Response Details:
-   • Status: 200 OK
-   • Timestamp: 1/5/2025, 10:30:45 AM
-
-✨ Your video will be processed shortly!
-\`\`\`
-
-## Web Interface
-
-The project also includes a web interface at the root URL with a beautiful dark red gradient theme for submitting videos through a browser.
-
-## Technical Details
-
-- **Framework**: Next.js 15 with App Router
-- **Styling**: Tailwind CSS v4
-- **Webhook**: Zapier integration
-- **Node Version**: 18+ (for native fetch support)
-
-## Project Structure
-
-\`\`\`
-deaf-assist/
-├── app/
-│   ├── api/submit/route.ts    # API route for web form
-│   ├── page.tsx                # Web interface
-│   └── layout.tsx              # Root layout
-├── scripts/
-│   └── submit-video.js         # Terminal submission script
-└── README.md                   # This file
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/Sidd1104/DEAF-PROJECT/edit/main/README.md
+cd deaf-assistance
